@@ -1,0 +1,27 @@
+# 运行时生成
+_mcp_setup_done
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# 日志与临时
+*.log
+*.tmp
+*.bak
+
+# 个人表与配置
+*.CT
+*.ct
+*.cetrainer

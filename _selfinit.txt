@@ -1,0 +1,18 @@
+============================================================
+  Cheat Engine 7.7 Chinese  |  MCP bootstrap + launch
+============================================================
+[MCP] First launch: installing deps + writing Claude config (~10s, once) ...
+================================================================
+Cheat Engine 7.7 MCP 配置
+包目录：E:\CE77-CN
+================================================================
+[1/3] Python 3.13.0  OK
+      依赖已就位（mcp + pywin32）
+[2/3] 检查桥接文件
+      autorun\zz_mcp_bridge.lua  OK
+      MCP\MCP_Server\ce_mcp_bridge.lua  OK
+      MCP\MCP_Server\mcp_cheatengine.py  OK
+[3/3] 写入 Claude Desktop 配置
+      已写入 C:\Users\Administrator\AppData\Roaming\Claude\claude_desktop_config.json
+[MCP] init done
+[CE ] launching Cheat Engine ...

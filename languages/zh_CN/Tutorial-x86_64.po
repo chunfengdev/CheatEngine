@@ -1,0 +1,1071 @@
+# By: 小莫
+# xm@aoe.top
+# Github: https://github.com/3DMXM/Cheat-Engine-CN
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+#: tform1.btnok.caption
+msgctxt "tform1.btnok.caption"
+msgid "OK"
+msgstr "确定"
+
+#: tform1.button1.caption
+msgctxt "tform1.button1.caption"
+msgid "Next Ⓟⓔⓝⓘⓢ"
+msgstr "下一步"
+
+#: tform1.button1.hint
+msgid "Click this to continue!!!"
+msgstr "点击此处继续！"
+
+#: tform1.button2.caption
+msgid "Button2"
+msgstr "按钮 2"
+
+#: tform1.caption
+msgid "Cheat Engine Tutorial v3.4 Ⓟⓔⓝⓘⓢ"
+msgstr "Cheat Engine 教程 v3.4 Ⓟⓔⓝⓘⓢ"
+
+#: tform1.edtpassword.hint
+msgid "Use this to go imeadiatly to the step you want to try"
+msgstr "使用密码立即跳转到要尝试的关卡"
+
+#: tform1.edtpassword.text
+msgid "090453"
+msgstr "090453"
+
+#: tform1.label1.caption
+msgid "Password"
+msgstr "跳关密码"
+
+#: tform10.button3.caption
+msgid "Restart game"
+msgstr "重启游戏"
+
+#: tform10.button4.caption
+msgctxt "tform10.button4.caption"
+msgid "Attack"
+msgstr "攻击"
+
+#: tform10.button5.caption
+msgctxt "tform10.button5.caption"
+msgid "Attack"
+msgstr "攻击"
+
+#: tform10.button6.caption
+msgctxt "tform10.button6.caption"
+msgid "Restart game and autoplay"
+msgstr "重启游戏并自动战斗"
+
+#: tform10.button7.caption
+msgctxt "tform10.button7.caption"
+msgid "Attack"
+msgstr "攻击"
+
+#: tform10.button8.caption
+msgctxt "tform10.button8.caption"
+msgid "Attack"
+msgstr "攻击"
+
+#: tform10.caption
+msgid "Step 9"
+msgstr "第 9 关"
+
+#: tform10.label1.caption
+msgctxt "tform10.label1.caption"
+msgid "100"
+msgstr "100"
+
+#: tform10.label10.caption
+msgctxt "tform10.label10.caption"
+msgid "Health: 500"
+msgstr "生命值：500"
+
+#: tform10.label2.caption
+msgctxt "tform10.label2.caption"
+msgid "Health:"
+msgstr "生命值："
+
+#: tform10.label3.caption
+msgid "Player 1: Dave"
+msgstr "玩家 1：Dave"
+
+#: tform10.label4.caption
+msgctxt "tform10.label4.caption"
+msgid "Health: 100"
+msgstr "生命值：100"
+
+#: tform10.label5.caption
+msgid "Player 2: Eric"
+msgstr "玩家 2：Eric"
+
+#: tform10.label6.caption
+msgctxt "tform10.label6.caption"
+msgid "Health: 100"
+msgstr "生命值：100"
+
+#: tform10.label7.caption
+msgid "C. Player 3: HAL"
+msgstr "电脑玩家 3：HAL"
+
+#: tform10.label8.caption
+msgctxt "tform10.label8.caption"
+msgid "Health: 500"
+msgstr "生命值：500"
+
+#: tform10.label9.caption
+msgid "C. Player 4: KITT"
+msgstr "电脑玩家 4：KITT"
+
+#: tform2.button1.caption
+msgctxt "tform2.button1.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform2.button2.caption
+msgctxt "tform2.button2.caption"
+msgid "Hit me"
+msgstr "打我"
+
+#: tform2.caption
+msgid "Step 2"
+msgstr "第 2 关"
+
+#: tform2.label1.caption
+msgctxt "tform2.label1.caption"
+msgid "100"
+msgstr "100"
+
+#: tform2.label2.caption
+msgctxt "tform2.label2.caption"
+msgid "Health:"
+msgstr "生命值："
+
+#: tform2.speedbutton1.caption
+msgctxt "tform2.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tform3.button1.caption
+msgctxt "tform3.button1.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform3.button2.caption
+msgctxt "tform3.button2.caption"
+msgid "Hit me"
+msgstr "打我"
+
+#: tform3.caption
+msgid "Step 3"
+msgstr "第 3 关"
+
+#: tform3.label1.caption
+msgid " "
+msgstr " "
+
+#: tform3.speedbutton1.caption
+msgctxt "tform3.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tform4.button1.caption
+msgctxt "tform4.button1.caption"
+msgid "OK"
+msgstr "确定"
+
+#: tform4.caption
+msgid "Tutorial End"
+msgstr "教程结束"
+
+#: tform4.label1.caption
+msgid "Well done, you've completed the tutorial of Cheat Engine."
+msgstr "做得好，你已经完成了 Cheat Engine 教程。"
+
+#: tform4.label2.caption
+msgid "Just play around with the tutorial and learn how the other scanmethods work."
+msgstr "可以继续尝试本教程，了解其他扫描方法的工作原理。"
+
+#: tform4.label3.caption
+msgid "And you can always check out the Cheat Engine Forum for useful information and ask for help"
+msgstr "你也可以随时访问 Cheat Engine 论坛，查找实用信息或寻求帮助"
+
+#: tform4.label4.caption
+msgid "Cheat Engine Forum"
+msgstr "Cheat Engine 论坛"
+
+#: tform5.button1.caption
+msgid "Fire"
+msgstr "开火"
+
+#: tform5.button2.caption
+msgctxt "tform5.button2.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform5.button3.caption
+msgctxt "tform5.button3.caption"
+msgid "Hit me"
+msgstr "打我"
+
+#: tform5.caption
+msgid "Step 4"
+msgstr "第 4 关"
+
+#: tform5.label1.caption
+msgctxt "tform5.label1.caption"
+msgid "100"
+msgstr "100"
+
+#: tform5.label2.caption
+msgid "Ammo"
+msgstr "弹药"
+
+#: tform5.label3.caption
+msgctxt "tform5.label3.caption"
+msgid "Health:"
+msgstr "生命值："
+
+#: tform5.label4.caption
+msgctxt "tform5.label4.caption"
+msgid "100"
+msgstr "100"
+
+#: tform5.label5.caption
+msgid "(float)"
+msgstr "（单浮点数）"
+
+#: tform5.label6.caption
+msgid "(double)"
+msgstr "（双浮点数）"
+
+#: tform5.speedbutton1.caption
+msgctxt "tform5.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tform6.button1.caption
+msgctxt "tform6.button1.caption"
+msgid "Change value"
+msgstr "改变数值"
+
+#: tform6.button2.caption
+msgctxt "tform6.button2.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform6.caption
+msgid "Step 5"
+msgstr "第 5 关"
+
+#: tform6.label1.caption
+msgctxt "tform6.label1.caption"
+msgid "100"
+msgstr "100"
+
+#: tform6.speedbutton1.caption
+msgctxt "tform6.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tform7.button1.caption
+msgctxt "tform7.button1.caption"
+msgid "Change value"
+msgstr "改变数值"
+
+#: tform7.button2.caption
+msgctxt "tform7.button2.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform7.button3.caption
+msgctxt "tform7.button3.caption"
+msgid "Change pointer"
+msgstr "改变指针"
+
+#: tform7.caption
+msgid "Step 6"
+msgstr "第 6 关"
+
+#: tform7.label1.caption
+msgctxt "tform7.label1.caption"
+msgid "100"
+msgstr "100"
+
+#: tform7.label2.caption
+msgctxt "tform7.label2.caption"
+msgid "3"
+msgstr "3"
+
+#: tform7.speedbutton1.caption
+msgctxt "tform7.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tform8.button1.caption
+msgctxt "tform8.button1.caption"
+msgid "Hit me"
+msgstr "打我"
+
+#: tform8.button2.caption
+msgctxt "tform8.button2.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform8.caption
+msgid "Step 7"
+msgstr "第 7 关"
+
+#: tform8.label1.caption
+msgctxt "tform8.label1.caption"
+msgid "Health: 100"
+msgstr "生命值：100"
+
+#: tform8.speedbutton1.caption
+msgctxt "tform8.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tform9.button1.caption
+msgctxt "tform9.button1.caption"
+msgid "Change value"
+msgstr "改变数值"
+
+#: tform9.button2.caption
+msgctxt "tform9.button2.caption"
+msgid "Next"
+msgstr "下一步"
+
+#: tform9.button3.caption
+msgctxt "tform9.button3.caption"
+msgid "Change pointer"
+msgstr "改变指针"
+
+#: tform9.caption
+msgid "Step 8"
+msgstr "第 8 关"
+
+#: tform9.label1.caption
+msgctxt "tform9.label1.caption"
+msgid "100"
+msgstr "100"
+
+#: tform9.label2.caption
+msgctxt "tform9.label2.caption"
+msgid "3"
+msgstr "3"
+
+#: tform9.speedbutton1.caption
+msgctxt "tform9.speedbutton1.caption"
+msgid "Skip"
+msgstr "跳过"
+
+#: tfrmhelp.caption
+msgid "Help"
+msgstr "帮助"
+
+#: tfrmhelp.image1.hint
+msgid "More information like videos for this step and written tutorials"
+msgstr "查看本关的视频、文字教程等更多信息"
+
+#: unit1.rsfirststeptoohardbettergiveupnow
+msgid "First step too hard? Go to forum.cheatengine.org, then click on \"Tutorials\" for helpful guides!"
+msgstr "第一关就太难了？请前往 forum.cheatengine.org，点击“Tutorials”查看实用指南！"
+
+#: unit1.rstutorial1
+msgid ""
+"Welcome to the Cheat Engine Tutorial (v3.6)\n"
+"\n"
+"This tutorial will teach you the basics of cheating in video games. It will also show you foundational aspects of using Cheat Engine (or CE for short). Follow the steps below to get started.\n"
+"\n"
+"1: Open Cheat Engine if it currently isn't running.\n"
+"2: Click on the \"Open Process\" icon (it's the top-left icon with the computer on it, below \"File\".).\n"
+"3: With the Process List window now open, look for this tutorial's process in the list. It will look something like \"00001F98-Tutorial-x86_64.exe\" or \"0000047C-Tutorial-i386.exe\". (The first 8 numbers/letters will probably be different.)\n"
+"4: Once you've found the process, click on it to select it, then click the \"Open\" button. (Don't worry about all the other buttons right now. You can learn about them later if you're interested.)\n"
+"\n"
+"Congratulations! If you did everything correctly, the process window should be gone with Cheat Engine now attached to the tutorial (you will see the process name towards the top-center of CE).\n"
+"\n"
+"Click the \"Next\" button below to continue, or fill in the password and click the \"OK\" button to proceed to that step.)\n"
+"\n"
+"If you're having problems, simply head over to forum.cheatengine.org, then click on \"Tutorials\" to view beginner-friendly guides!"
+msgstr ""
+"欢迎使用 Cheat Engine 教程（v3.6）\n"
+"\n"
+"本教程将介绍电子游戏作弊的基础知识，也会讲解使用 Cheat Engine（简称 CE）的基础操作。请按以下步骤开始。\n"
+"\n"
+"1：如果 Cheat Engine 尚未运行，请将其打开。\n"
+"2：点击“打开进程”图标（即左上角、“文件”菜单下方带有电脑图案的图标）。\n"
+"3：进程列表窗口打开后，在列表中找到本教程的进程。它的名称类似“00001F98-Tutorial-x86_64.exe”或“0000047C-Tutorial-i386.exe”（开头的 8 个数字或字母通常会有所不同）。\n"
+"4：找到该进程后，单击将其选中，再点击“打开”按钮（暂时不用理会其他按钮；感兴趣的话，可以稍后再了解）。\n"
+"\n"
+"恭喜！如果操作无误，进程列表窗口现在应该已经关闭，Cheat Engine 也已附加到本教程（你会在 CE 顶部中央附近看到进程名称）。\n"
+"\n"
+"点击下方的“下一步”按钮继续；也可以输入跳关密码，再点击“确定”按钮前往相应关卡。\n"
+"\n"
+"如果遇到问题，请前往 forum.cheatengine.org，点击“Tutorials”查看适合初学者的指南！"
+
+#: unit10.rsdead
+msgid "DEAD"
+msgstr "死亡"
+
+#: unit10.rsfailureyourteamdied
+msgid "Failure. Your team died"
+msgstr "战斗失败，你被团灭了"
+
+#: unit10.rshealth
+#, object-pascal-format
+msgid "Health: %s"
+msgstr "生命值：%s"
+
+#: unit10.rsrestartgameandautoplay
+msgctxt "unit10.rsrestartgameandautoplay"
+msgid "Restart game and autoplay"
+msgstr "重启游戏并再次战斗"
+
+#: unit10.rsstep9sharedcodepw
+#, object-pascal-format
+msgid "Step 9: Shared code: (PW=%s)"
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 9 关：共享代码（跳关密码=%s）"
+
+#: unit10.rsstop
+msgid "Stop"
+msgstr "停止战斗"
+
+#: unit10.rsthisplayerisalreadydeadrestartthegame
+msgid "This player is already dead. Restart the game"
+msgstr "这个玩家已经死亡，请重启游戏。"
+
+#: unit10.rstryagain10
+msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at cheatengine.org or perhaps someone already explained it better there. Are you sure you want to quit?"
+msgstr ""
+"这关玩的一头雾水，确实有点难？\n"
+"别担心。试着去百科搜索教程或者到论坛上询问，或许已经有人把它解释得非常简单。\n"
+"\n"
+"确定要退出吗？"
+
+#: unit10.rstutorialstep9
+msgid ""
+"This step will explain how to deal with code that is used for other object of the same type\n"
+"\n"
+"Often when you've found health of a unit or your own player, you will find that if you remove the code, it affects enemies as well.\n"
+"In these cases you must find out how to distinguish between your and the enemies objects.\n"
+"Sometimes this is as easy as checking the first 4 bytes (Function pointer table) which often point to a unique location for the player, and sometimes it's a team number, or a pointer to a pointer to a pointer to a pointer to a pointer to a playername. It all depends on the complexity of the game, and your luck\n"
+"\n"
+"The easiest method is finding what addresses the code you found writes to and then use the dissect data feature to compare against two structures. (Your unit(s)/player and the enemies) And then see if you can find out a way to distinguish between them.\n"
+"When you have found out how to distinguish between you and the computer you can inject an assembler script that checks for the condition and then either do not execute the code or do something else. (One hit kills for example)\n"
+"Alternatively, you can also use this to build a so called \"Array of byte\" string which you can use to search which will result in a list of all your or the enemies players\n"
+"In this tutorial I have implemented the most amazing game you will ever play.\n"
+"It has 4 players. 2 Players belong to your team, and 2 Players belong to the computer. \n"
+"Your task is to find the code that writes the health and make it so you win the game WITHOUT freezing your health\n"
+"To continue, press \"Restart game and autoplay\" to test that your code is correct\n"
+"\n"
+"\n"
+"Tip: Health is a float\n"
+"Tip2: There are multiple solutions"
+msgstr ""
+"本关将介绍如何处理由多个同类对象共用的代码。\n"
+"\n"
+"找到某个单位或玩家自身的生命值后，你经常会发现，删除相关代码也会影响敌人。\n"
+"遇到这种情况，必须找出区分己方对象和敌方对象的方法。\n"
+"有时只需检查前 4 个字节（函数指针表）即可；该值通常会指向玩家特有的位置。有时则要检查队伍编号，或逐级经过多个指针，最终指向玩家名称。具体方法取决于游戏的复杂程度和你的运气。\n"
+"\n"
+"最简单的方法是找出已发现代码会写入哪些地址，然后用“分析数据”功能比较两个结构（己方单位或玩家与敌方单位），看看能否找到区分两者的依据。\n"
+"找到区分玩家与电脑的方法后，就可以注入汇编脚本来检查条件，并据此跳过原代码或执行其他操作（例如一击必杀）。\n"
+"也可以据此构造所谓的“字节数组”字符串进行搜索，从而列出己方或敌方的所有玩家。\n"
+"本教程实现了一个你将玩到的最精彩的游戏。\n"
+"游戏中有 4 名玩家，其中 2 名属于你的队伍，另外 2 名属于电脑。\n"
+"你的任务是找出写入生命值的代码，并在不冻结生命值的情况下赢得游戏。\n"
+"完成后，请点击“重启游戏并自动战斗”，测试代码是否正确。\n"
+"\n"
+"\n"
+"提示：生命值为单浮点数。\n"
+"提示 2：本关有多种解法。"
+
+#: unit10.rsu10thiswasthelasttutorial
+msgid "This was the last tutorial and you skipped it. You lose"
+msgstr "这是最后一关，而你跳过了它。你失败了"
+
+#: unit2.rsawyouredeathletmereviveyou
+msgctxt "unit2.rsawyouredeathletmereviveyou"
+msgid "Aw, you're dead! Let me revive you"
+msgstr "嘣，你已经死了！没事，让我复活你"
+
+#: unit2.rsloser
+msgctxt "unit2.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit2.rsquittingonstep2thisistheeasieststepthereisfindheal
+msgid "Quitting on step2? This is the easiest step there is. Find health, change health, done.... Sure you want to quit?"
+msgstr ""
+"什么？你要退出第2关？\n"
+"嘿！听着，后面没有比这更简单的一关了！你只要搜索数值，打我，再搜索数值，肯定能找到生命值的地址……\n"
+"确定要退出吗？"
+
+#: unit2.rsstep2exactvaluescanningpw
+msgid "Step 2: Exact Value scanning (PW="
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 2 关：精确数值扫描 (跳关密码="
+
+#: unit2.rstutorialstep2
+msgid ""
+"Now that you have opened the tutorial with Cheat Engine let's get on with the next step.\n"
+"\n"
+"You can see at the bottom of this window is the text Health: xxx\n"
+"Each time you click 'Hit me'  your health gets decreased.\n"
+"\n"
+"To get to the next step you have to find this value and change it to 1000\n"
+"\n"
+"To find the value there are different ways, but I'll tell you about the easiest, 'Exact Value':\n"
+"First make sure value type is set to at least 2-bytes or 4-bytes. 1-byte will also work, but you'll run into an easy to fix problem when you've found the address and want to change it. The 8-byte may perhaps works if the bytes after the address are 0, but I wouldn't take the bet.\n"
+"Single, double, and the other scans just don't work, because they store the value in a different way.\n"
+"\n"
+"When the value type is set correctly, make sure the scantype is set to 'Exact Value'\n"
+"Then fill in the number your health is in the value box. And click 'First Scan'\n"
+"After a while (if you have an extremely slow pc) the scan is done and the results are shown in the list on the left.\n"
+"\n"
+"If you find more than 1 address and you don't know for sure which address it is, click 'Hit me', fill in the new health value into the value box, and click 'Next Scan'\n"
+"repeat this until you're sure you've found it. (that includes that there's only 1 address in the list.....)\n"
+"\n"
+"Now double click the address in the list on the left. This makes the address pop-up in the list at the bottom, showing you the current value.\n"
+"Double click the value, (or select it and press enter), and change the value to 1000.\n"
+"\n"
+"If everything went ok the Next button should become enabled, and you're ready for the next step.\n"
+"\n"
+"\n"
+"Note:\n"
+"If you did anything wrong while scanning, click \"New Scan\" and repeat the scanning again.\n"
+"Also, try playing around with the value and click 'Hit me'."
+msgstr ""
+"------------------------------------------------------------------\n"
+"\n"
+"现在你已经用 Cheat Engine 打开了本教程，我们继续下一步。这次要修改游戏中的生命值。\n"
+"窗口底部会显示“生命值：xxx”。每次点击“打我”，生命值都会减少。\n"
+"\n"
+"\n"
+"◆ 过关条件：将生命值修改为 1000。\n"
+"\n"
+"\n"
+"------------------------------------------------------------------\n"
+"\n"
+"\n"
+"【提示】\n"
+"\n"
+"找到生命值地址的方法有很多，这里介绍最简单的“精确数值”扫描：\n"
+"\n"
+" ▪ 首先，将“扫描类型”设为“精确数值”。\n"
+" ▪ 接着，将“数值类型”设为“2 字节”或“4 字节”。“1 字节”也能用，但修改结果时会遇到一个很容易解决的问题。如果该地址后面的字节都是 0，“8 字节”或许也能用，不过不建议碰运气。“单浮点数”、“双浮点数”等类型的存储方式不同，在这里无法使用。\n"
+" ▪ 然后，在上方的“数值”框中输入当前生命值，并点击“首次扫描”。\n"
+"\n"
+"等待扫描完毕，左侧列表会显示扫描结果。你可能会找到很多地址，暂时无法确定哪个才是正确的。\n"
+"\n"
+"点击“打我”让生命值发生变化，然后输入新的数值并点击“再次扫描”。反复操作，直到确定找到了正确地址（通常列表中只会剩下一个地址）。\n"
+"\n"
+"双击这个地址，它会出现在窗口底部的列表中，并显示当前数值。双击该数值（或选中后按 Enter），将它改为 1000。\n"
+"\n"
+"\n"
+"如果操作正确，“下一步”按钮就会变为可用。\n"
+"恭喜你，过关了！准备好进入下一关吧！\n"
+"\n"
+"\n"
+"------------------------------------------------------------------\n"
+"\n"
+"【备注】\n"
+"如果扫描时操作有误或输错数值，请点击“新建扫描”，然后重新进行扫描。\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"对了，试着多点击几次“打我”看看效果！"
+
+#: unit3.rsdead
+msgid "Seems you've done it again! Let me get a replacement! (And restart your scan!)"
+msgstr "看来你又调皮了！很好，我再给你换一个血条！（然后重新开始扫描）"
+
+#: unit3.rsloser
+msgctxt "unit3.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit3.rsstep3unknowninitialvaluepw
+msgid "Step 3: Unknown initial value (PW="
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 3 关：未知初始值 (跳关密码="
+
+#: unit3.rstryagain3
+msgid "Step 3 isn't really that hard. Just do a new scan, unkown initial value and then decreased value till you find it. Almost everyone gets past this one. Sure you want to quit?"
+msgstr ""
+"等等，别放弃啊！第3关其实并不难！\n"
+"扫描一次未知初始值，然后减少数值，再次扫描，反复操作直到找到它。几乎所有人能通过这一关。\n"
+"你真的要退出吗？"
+
+#: unit3.rstutorialstep3
+msgid ""
+"Ok, seeing that you've figured out how to find a value using exact value let's move on to the next step.\n"
+"\n"
+"First things first though. Since you are doing a new scan, you have to click on New Scan first, to start a new scan. (You may think this is straighforward, but you'd be surprised how many people get stuck on that step) I won't be explaining this step again, so keep this in mind.\n"
+"Now that you've started a new scan, let's continue.\n"
+"\n"
+"In the previous test we knew the initial value so we could do an exact value search, but now we have a status bar where we don't know the starting value.\n"
+"We only know that the value is between 0 and 500. And each time you click 'Hit me' you lose some health. The amount you lose each time is shown above the status bar.\n"
+"\n"
+"Again there are several different ways to find the value. (like doing a decreased value by... scan), but I'll only explain the easiest. \"Unknown initial value\", and decreased value.\n"
+"Because you don't know the value it is right now, exact value wont do any good, so choose as scantype 'Unknown initial value', again, the value type is 4-bytes. (Most windows apps use 4-bytes.) Click First scan and wait till it's done.\n"
+"\n"
+"When it is done click 'Hit me'. You'll lose some of your health. (the amount you lost shows for a few seconds and then disappears, but you don't need that)\n"
+"Now go to Cheat Engine, and choose 'Decreased Value' and click 'Next Scan'\n"
+"When that scan is done, click 'Hit me' again, and repeat the above till you only find a few. \n"
+"\n"
+"We know the value is between 0 and 500, so pick the one that is most likely the address we need, and add it to the list.\n"
+"Now change the health to 5000, to proceed to the next step."
+msgstr ""
+"------------------------------------------------------------------\n"
+"\n"
+"看来你已经学会如何用精确数值查找地址了，我们继续下一步。\n"
+"\n"
+"首先要注意：开始一轮全新的扫描前，必须点击“新建扫描”。这个操作看似简单，却经常有人忘记。后面不再重复提醒，请记住这一点。点击“新建扫描”后再继续。\n"
+"\n"
+"上一关已知初始值，所以可以进行精确数值扫描。\n"
+"\n"
+"但现在窗口底部只有一条不知道初始值的生命条。我们只知道数值在 0 到 500 之间；每次点击“打我”都会损失一些生命值，本次减少的数值会短暂显示在生命条上方。\n"
+"\n"
+"◆ 过关条件：将生命值修改为 5000。\n"
+"\n"
+"\n"
+"------------------------------------------------------------------\n"
+"\n"
+"\n"
+"【提示】\n"
+"\n"
+"找到地址的方法同样有很多，例如使用“数值减少了…”扫描。这里介绍最简单的“未知初始值”和“减少的数值”组合：\n"
+"\n"
+" ▪ 将“扫描类型”设为“未知初始值”。\n"
+" ▪ 将“数值类型”设为“4 字节”（大多数 Windows 应用程序使用 4 字节）。\n"
+" ▪ 点击“首次扫描”并等待扫描完成。\n"
+"\n"
+"等待扫描完毕，左边列表上方可能提示已经找到了好几十万个地址，但是不要紧。\n"
+"\n"
+" ▪ 点击“打我”，减少一些生命值（减少量会显示几秒，然后消失，不必记住）。\n"
+" ▪ 将“扫描类型”改为“减少的数值”。\n"
+" ▪ 点击“再次扫描”。\n"
+"\n"
+"扫描完成后，再点击“打我”并重复以上操作，直到列表中只剩几个地址。\n"
+"我们已经知道数值在 0 到 500 之间。选择最可能的正确地址，将它添加到地址列表，再把生命值改为 5000。\n"
+"\n"
+"\n"
+"如果操作正确，“下一步”按钮就会变为可用。\n"
+"恭喜你，又学会了新知识！"
+
+#: unit5.rsconfirmclose5
+msgid "Come on. This step is simple. For health do a float scan, and for ammo a double type. (don't forget to disable fastscan for double in this case) Just ignore the fact that it looks different because it has a \".\" in the value. You sure you want to quit?"
+msgstr ""
+"加油！其实这一关非常简单！不要放弃啊！\n"
+"用单浮点数扫描生命值，用双浮点数扫描弹药；本关扫描双浮点数时，别忘了禁用“快速扫描”。\n"
+"确定要退出吗？"
+
+#: unit5.rsdead
+#, object-pascal-format
+msgid "I think you're dead!%sPress ok to become a brain eating zombie"
+msgstr "我想你已经死了！%s按确定变成吃脑子的丧尸"
+
+#: unit5.rsloser
+msgctxt "unit5.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit5.rsoutofammo
+#, object-pascal-format
+msgid "Out of ammo!%sPress ok to stock up on some ammo"
+msgstr "弹药耗尽！%s按“确定”补充弹药"
+
+#: unit5.rsstep4floatingpointspw
+msgid "Step 4: Floating points (PW="
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 4 关：浮点数 (跳关密码="
+
+#: unit5.rstutorialstep4
+msgid ""
+"In the previous tutorial we used bytes to scan, but some games store information in so called 'floating point' notations. \n"
+"(probably to prevent simple memory scanners from finding it the easy way)\n"
+"a floating point is a value with some digits behind the point. (like 5.12 or 11321.1)\n"
+"\n"
+"Below you see your health and ammo. Both are stored as Floating point notations, but health is stored as a float and ammo is stored as a double.\n"
+"Click on hit me to lose some health, and on shoot to decrease your ammo with 0.5\n"
+" \n"
+"You have to set BOTH values to 5000 or higher to proceed.\n"
+"\n"
+"Exact value scan will work fine here, but you may want to experiment with other types too.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"Hint: It is recommended to disable \"Fast Scan\" for type double"
+msgstr ""
+"上一关使用字节类型进行扫描，但有些游戏会用所谓的“浮点数”格式存储信息（可能是为了避免被简单的内存扫描器轻易找到）。浮点数是带有小数部分的数值，例如 5.12 或 11321.1。\n"
+"\n"
+"下方会显示生命值和弹药。两者都以浮点数格式存储，但生命值使用“单浮点数”，弹药使用“双浮点数”。\n"
+"点击“打我”会减少一些生命值；点击“开火”会让弹药减少 0.5。\n"
+"\n"
+"◆ 过关条件：将生命值和弹药都改为 5000 或更高。\n"
+"\n"
+"本关使用“精确数值”扫描即可，你也可以尝试其他扫描方式。\n"
+"\n"
+"提示：扫描“双浮点数”时，建议禁用“快速扫描”。"
+
+#: unit6.rsloser
+msgctxt "unit6.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit6.rsstep5codefinderpw
+#, object-pascal-format
+msgid "Step 5: Code finder (PW=%s)"
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 5 关：代码查找（跳关密码=%s）"
+
+#: unit6.rstryagain6
+msgid "This may look difficult, but it shouldn't be. Basically find health, right click health, find what overwrites it, change health, click replace, change health, done.  But don't feel down if you don't get it. At least you know the basics of memory scanning...  Are you sure you want to quit?"
+msgstr ""
+"这一关确实看起来有些难，但这是必须掌握的基本功。\n"
+"先找出生命值地址，右键，找出是什么改写了它，接着点替换就完事了。\n"
+"\n"
+"实在不知道怎么操作也不要沮丧，没事的，至少你现在已经知道扫描内存的最基本原理了...\n"
+"\n"
+"确定要退出吗？"
+
+#: unit6.rstutorialstep5
+msgid ""
+"Sometimes the location of a value is stored at changes, when you restart the game, or even while you're playing. In that case you can use 2 things to still make a table that works.\n"
+"In this step I'll try to describe how to use the Code Finder function.\n"
+"\n"
+"The value down here will be at a different location each time you start the tutorial, so a normal entry in the address list wouldn't work.\n"
+"First try to find the address. (You've got to this point so I assume you know how to do that.)\n"
+"When you've found the address, right-click the address in Cheat Engine and choose \"Find out what writes to this address\". A window will pop up with an empty list.\n"
+"Then click on the Change value button in this tutorial, and go back to Cheat Engine. If everything went right, there should be an address with assembler code there now.\n"
+"Click it and choose the Replace option to replace it with code that does nothing. That will also add the code address to the code list in the Advanced Options window. (Which gets saved if you save your table.)\n"
+"\n"
+"Click on Stop, so the game will start running normal again, and click on Close to close the window.\n"
+"Now, click on Change value, and if everything went right the Next button should become enabled.\n"
+"\n"
+"Note: When you're freezing the address with a high enough speed it may happen that Next becomes visible anyhow."
+msgstr ""
+"重启游戏后，甚至在游戏运行期间，数值的存储位置有时会发生变化。遇到这种情况，仍有两种方法可以制作持续有效的作弊表。本关先介绍如何使用“代码查找器”。\n"
+"\n"
+"每次启动本教程时，下方数值所在的位置都会不同，因此在地址列表中直接保存普通地址并不能长期生效。\n"
+"首先像前几关一样找到该数值的地址。找到后，在 Cheat Engine 中右键单击该地址，选择“找出是什么写入了这个地址”，此时会弹出一个列表为空的窗口。\n"
+"\n"
+"点击教程中的“改变数值”按钮，然后返回 Cheat Engine。如果操作正确，列表中会出现一条带有汇编代码的地址。\n"
+"选中它并点击“替换”，将该指令替换为不执行任何操作的代码。该代码地址也会被添加到“高级选项”窗口的代码列表中；保存作弊表时，这个列表也会一并保存。\n"
+"\n"
+"点击“停止”，让游戏恢复正常运行，再点击“关闭”退出该窗口。\n"
+"现在再次点击“改变数值”。如果操作正确，“下一步”按钮会变为可用。\n"
+"\n"
+"注意：如果以足够高的速度冻结该地址，也可能让“下一步”按钮出现，但这不是本关要学习的解法。"
+
+#: unit6.rswelldoneyouscrewedupthetutorial
+msgctxt "unit6.rswelldoneyouscrewedupthetutorial"
+msgid "Well done, you screwed up the tutorial!!!!"
+msgstr "很好，做的很好！你成功搞砸了教程！！！！"
+
+#: unit7.rsdontfuckingfreezethepointer
+msgid "I'm sorry, but freezing the pointer is not really a functional solution"
+msgstr "抱歉，冻结指针不是真正可行的办法"
+
+#: unit7.rsloser
+msgctxt "unit7.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit7.rsstep6pointerspw
+#, object-pascal-format
+msgid "Step 6: Pointers: (PW=%s)"
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 6 关：指针（跳关密码=%s）"
+
+#: unit7.rstryagain7
+msgid "So, pointers are too difficult eh? Don't worry, try again later. For most beginners this is difficult to grasp. But I have to tell you it's a powerful feature if you learn to use it. Are you sure you want to quit?"
+msgstr ""
+"所以，指针这玩意真的太难了吗？\n"
+"\n"
+"不要紧，放松一下心情，晚点再尝试。对大多数新手来说，这确实有些难以理解的。但我要告诉你，它是一个非常强大的功能，如果你能学会使用它的话。\n"
+"\n"
+"确认要退出吗？"
+
+#: unit7.rstutorialstep6
+msgid ""
+"Step 6: Pointers (PW = 098712)\n"
+"In earlier steps you found values by scanning memory directly. This works only as long as the value stays at the same address. Many programs and games store values at different memory locations while running or each time they start. When that happens, normal scans no longer work. Pointers are used to solve this problem.\n"
+"\n"
+"A pointer is an address that contains another address. Even if the final value moves, the pointer usually stays the same, which allows you to always find the value again.\n"
+"\n"
+"At the bottom of the tutorial program there are two buttons. One button changes only the value. The other button changes both the value and the memory location. This step teaches you how to find a pointer that still works even when the location changes.\n"
+"\n"
+"You do not need to know assembly language for this step, but basic understanding will help.\n"
+"\n"
+"First, find the address of the value the same way you did in previous steps. Once you have the correct address, right-click it and choose “Find out what accesses this address.” A new window will open.\n"
+"\n"
+"Now click the button in the tutorial that changes the value. One or more instructions will appear in the list. It is normal to see multiple results. Some instructions write to the address, and others only read from it.\n"
+"\n"
+"You can double-click any instruction or select it and click “More Info” to see detailed information. Do not worry if you are unsure which instruction to use at first.\n"
+"\n"
+"When looking at the instructions, focus on how the memory address inside the square brackets is calculated. If an instruction does not have anything between a [ and ], ignore it and try another one.\n"
+"\n"
+"Both read and write instructions can be useful. Even if an instruction only reads the value, it still shows how the address was calculated. Some read instructions may also modify the register they use. This is not a problem.\n"
+"\n"
+"Remember that you started by telling Cheat Engine to find what accesses this specific address. That means the expression inside the square brackets must evaluate to the address of the value you found.\n"
+"\n"
+"For example, you might see an instruction like:\n"
+"mov eax,[eax]\n"
+"\n"
+"This may look confusing at first. You can think of it as:\n"
+"mov eax,[eax+0]\n"
+"\n"
+"Since you know that [eax+0] was the address you told Cheat Engine to watch, this means that the value in the EAX register before the instruction ran must have been the address of the value itself. In this case, EAX is the pointer and the offset is 0.\n"
+"\n"
+"The same logic applies to other instructions. Even if the instruction changes a register, you can still use the calculation inside the square brackets to determine which register holds the base pointer and what offset is used.\n"
+"\n"
+"If Cheat Engine’s extra information window shows what it believes the pointer value is, remember that value.\n"
+"\n"
+"Next, go back to the main Cheat Engine window and scan for the pointer value. Use an exact value scan in hexadecimal. If the target program is 32-bit, use a 4 byte scan. If the target program is 64-bit, pointers are usually 8 bytes, so use an 8 byte scan instead.\n"
+"\n"
+"After scanning, you may get one address or many addresses. In most cases, the correct pointer is the smallest address in the list.\n"
+"\n"
+"Now click “Add Address Manually” and enable the pointer checkbox. The window will change and allow you to enter a pointer address and an offset.\n"
+"\n"
+"Enter the pointer address you found. You can enter it relative to the process, for example “Tutorial-i386.exe + xxxxxx,” or you can double-click the address in the scan results to add it to the address list and then use the absolute address shown there.\n"
+"\n"
+"Now enter the offset. If the instruction looked like [esi+12], then the offset is 12 in hexadecimal. If it looked like [esi], then the offset is 0.\n"
+"\n"
+"If the instruction was more complicated, such as:\n"
+"[EAX*2 + EDX + 00000310]\n"
+"\n"
+"Then EDX is the pointer, and everything else is part of the offset. For example, if eax was 4C, the offset would be calculated as 2 times 4C plus 310, which equals 3A8 in hexadecimal. You can use Windows Calculator in Programmer mode to do hexadecimal calculations.\n"
+"\n"
+"Click OK to add the pointer. If everything was done correctly, the address in the list will show something like P->xxxxxxx, where xxxxxxx is the actual address of the value. If it does not, then something went wrong in an earlier step.\n"
+"\n"
+"Finally, use the pointer you added to change the value to 5000 and check the Active box to freeze it. Then click the Change Pointer button in the tutorial. If the pointer works correctly, the Next button will appear.\n"
+"\n"
+"\n"
+"\n"
+"As an extra option, you can also use Cheat Engine’s pointer scanner to automatically search for pointers. This is especially useful in real games, but it is slower and more advanced."
+msgstr ""
+"第 6 关：指针（跳关密码 = 098712）\n"
+"前几关通过直接扫描内存来查找数值。只有当数值始终位于同一地址时，这种方法才有效。许多程序和游戏在运行期间或每次启动时，都会把数值存放到不同的内存位置；这时普通扫描就无法持续生效，而指针可以解决这个问题。\n"
+"\n"
+"指针是一个存放了另一个地址的地址。即使最终数值的位置发生变化，指针通常仍保持不变，因此可以通过它重新找到该数值。\n"
+"\n"
+"教程窗口底部有两个按钮：一个只改变数值，另一个同时改变数值和内存位置。本关将教你寻找一个即使内存位置变化仍然有效的指针。\n"
+"\n"
+"本关不要求你掌握汇编语言，但具备基础知识会有所帮助。\n"
+"\n"
+"首先，像前几关一样找到正确的数值地址。右键单击该地址，选择“找出是什么访问了这个地址”，此时会打开一个新窗口。\n"
+"\n"
+"点击教程中用于改变数值的按钮，列表中会出现一条或多条指令。出现多个结果很正常：有些指令会写入该地址，有些只会读取它。\n"
+"\n"
+"双击任意指令，或选中后点击“更多信息”，即可查看详细信息。一开始不确定该用哪条指令也没关系。\n"
+"\n"
+"查看指令时，重点关注方括号内的内存地址是如何计算的。如果某条指令的 [ 和 ] 之间没有任何内容，请忽略它并尝试另一条。\n"
+"\n"
+"读取和写入指令都可能有用。即使一条指令只读取数值，它仍会显示地址的计算方式。有些读取指令还会修改所用的寄存器，这并不影响分析。\n"
+"\n"
+"别忘了，你让 Cheat Engine 查找的是访问这个特定地址的指令，因此方括号内表达式的计算结果必然等于你找到的数值地址。\n"
+"\n"
+"例如，你可能会看到：\n"
+"mov eax,[eax]\n"
+"\n"
+"它一开始可能不太好理解，可以将其看作：\n"
+"mov eax,[eax+0]\n"
+"\n"
+"你已知 [eax+0] 就是让 Cheat Engine 监视的地址，因此该指令执行前，EAX 寄存器中的值必然是这个数值本身的地址。在此例中，EAX 是指针，偏移量为 0。\n"
+"\n"
+"其他指令也可以用同样的逻辑分析。即使指令会修改某个寄存器，仍可根据方括号内的计算式判断哪个寄存器存放基址，以及使用了什么偏移量。\n"
+"\n"
+"如果 Cheat Engine 的“更多信息”窗口给出了它推测的指针值，请记住该值。\n"
+"\n"
+"接下来返回 Cheat Engine 主窗口，以十六进制进行“精确数值”扫描，查找这个指针值。目标程序为 32 位时使用“4 字节”；目标程序为 64 位时，指针通常占 8 字节，因此应使用“8 字节”。\n"
+"\n"
+"扫描后可能只得到一个地址，也可能得到很多地址。多数情况下，列表中最小的地址就是正确指针。\n"
+"\n"
+"点击“手动添加地址”并勾选“指针”。窗口随即会显示用于输入指针地址和偏移量的字段。\n"
+"\n"
+"输入刚找到的指针地址。可以输入相对于进程的地址，例如 Tutorial-i386.exe + xxxxxx；也可以双击扫描结果，将其添加到地址列表，再使用那里显示的绝对地址。\n"
+"\n"
+"然后输入偏移量。如果指令形如 [esi+12]，偏移量就是十六进制的 12；如果形如 [esi]，偏移量就是 0。\n"
+"\n"
+"如果指令更复杂，例如：\n"
+"[EAX*2 + EDX + 00000310]\n"
+"\n"
+"那么 EDX 是指针，其余部分都属于偏移量。例如 EAX 为 4C 时，偏移量的计算方式为 2 * 4C + 310，十六进制结果为 3A8。可以使用 Windows 计算器的“程序员”模式进行十六进制运算。\n"
+"\n"
+"点击“确定”添加指针。如果操作正确，列表中的地址会显示为类似 P->xxxxxxx 的形式，其中 xxxxxxx 是数值的实际地址。如果没有这样显示，说明前面的某一步有误。\n"
+"\n"
+"最后，通过刚添加的指针将数值改为 5000，并勾选“激活”将其冻结。然后点击教程中的“改变指针”。如果指针有效，“下一步”按钮就会出现。\n"
+"\n"
+"此外，也可以使用 Cheat Engine 的指针扫描器自动搜索指针。这在实际游戏中尤其有用，但速度较慢，也更适合进阶用户。"
+
+#: unit7.rswelldoneyouscrewedupthetutorial
+msgctxt "unit7.rswelldoneyouscrewedupthetutorial"
+msgid "Well done, you screwed up the tutorial!!!!"
+msgstr "做得好，你搞砸了这个教程！！！"
+
+#: unit7.rsyouvegotsecondslefttochangethevalueto5000
+#, object-pascal-format
+msgid "You have %s second%s left to change the value to 5000"
+msgstr "还剩 %s 秒，请将数值改为 5000%.0s"
+
+#: unit8.rsawyouredeathletmereviveyou
+msgctxt "unit8.rsawyouredeathletmereviveyou"
+msgid "Aw, you're dead! Let me revive you"
+msgstr "噢，你死了，让我复活你"
+
+#: unit8.rshealth
+msgid "Health"
+msgstr "生命值"
+
+#: unit8.rsloser
+msgctxt "unit8.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit8.rsstep7codeinjectionpw
+#, object-pascal-format
+msgid "Step 7: Code Injection: (PW=%s)"
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 7 关：代码注入（跳关密码=%s）"
+
+#: unit8.rstryagain8
+msgid "Code injections too tough? No problem, memory scanning and basic pointers should be enough to get you experienced enough and you can always try the tutorial later. Are you sure you want to quit?"
+msgstr ""
+"代码注入太难了？没关系，掌握内存扫描和基础指针后，你已经具备了积累经验所需的基本能力，以后随时可以回来继续挑战。\n"
+"\n"
+"确认要退出吗？"
+
+#: unit8.rstutorialstep7
+msgid ""
+"Code injection is a technique where you inject a piece of code into the target process, and then reroute the execution of code to go through your own written code.\n"
+"\n"
+"In this tutorial you'll have a health value and a button that will decrease your health by 1 each time you click it.\n"
+"Your task is to use code injection to make the button increase your health by 2 each time it is clicked.\n"
+"\n"
+"Start with finding the address and then find what writes to it.\n"
+"Then when you've found the code that decreases it browse to that address in the disassembler, and open the auto assembler window (Ctrl+A).\n"
+"There click on template and then code injection, and give it the address that decreases health (if it isn't already filled in correctly).\n"
+"That will generate a basic auto assembler injection framework you can use for your code.\n"
+"\n"
+"Notice the alloc, that will allocate a block of memory for your code cave, in the past, in the pre windows 2000 systems, people had to find code caves in the memory (regions of memory unused by the game), but that's luckily a thing of the past since windows 2000, and will these days cause errors when trying to be used, due to SP2 of XP and the NX bit of new CPUs.\n"
+"\n"
+"Also notice the line newmem: and originalcode: and the text \"Place your code here\".\n"
+"As you guessed it, write your code here that will increase the health with 2.\n"
+"A useful assembler instruction in this case is the \"ADD instruction\".\n"
+"\n"
+"Here are a few examples:\n"
+"\"ADD [00901234],9\" to increase the address at 00901234 with 9\n"
+"\"ADD [ESP+4],9\" to increase the address pointed to by ESP+4 with 9\n"
+"In this case, you'll have to use the same thing between the brackets as the original code has that decreases your health.\n"
+"\n"
+"Notice:\n"
+"It is recommended to delete the line that decreases your health from the original code section, else you'll have to increase your health with 3 (you increase with 3, the original code decreases with 1, so the end result is increase with 2), which might become confusing. But it's all up to you and your programming.\n"
+"\n"
+"Notice 2:\n"
+"In some games the original code can exist out of multiple instructions, and sometimes, not always, it might happen that a code at another place jumps into your jump instruction end will then cause unknown behavior. If that happens, you should usually look near that instruction and see the jumps and fix it, or perhaps even choose to use a different address to do the code injection from. As long as you're able to figure out the address to change from inside your injected code."
+msgstr ""
+"代码注入是指把一段代码注入目标进程，再改变程序的执行流程，使其转而执行你编写的代码。\n"
+"\n"
+"本关有一个生命值和一个“打我”按钮。每点击一次，生命值会减少 1。你的任务是使用代码注入，让每次点击该按钮时生命值增加 2。\n"
+"\n"
+"首先找到生命值地址，再找出是什么写入了这个地址。找到减少生命值的代码后，在反汇编程序中转到该地址，然后按 Ctrl+A 打开“自动汇编”窗口。\n"
+"在“自动汇编”窗口中依次选择“模板”和“代码注入”，并指定减少生命值的指令地址（如果地址已正确填入，直接确认即可）。系统会生成一个基本的自动汇编注入框架，供你编写代码。\n"
+"\n"
+"请留意 alloc：它会为代码洞分配一块内存。在 Windows 2000 以前，人们必须在内存中寻找游戏未使用的区域作为代码洞。Windows 2000 以后已不必这样做；由于 Windows XP SP2 和新式 CPU 的 NX 位，如今继续使用旧方法还可能引发错误。\n"
+"\n"
+"还要留意 newmem:、originalcode: 和注释 Place your code here。顾名思义，应在这里编写让生命值增加 2 的代码。本关可以使用 ADD 指令。\n"
+"\n"
+"示例：\n"
+"ADD [00901234],9    将地址 00901234 中的数值增加 9\n"
+"ADD [ESP+4],9       将 ESP+4 所指地址中的数值增加 9\n"
+"本关应在方括号内使用与原始减血指令相同的地址表达式。\n"
+"\n"
+"注意：\n"
+"建议删除 originalcode: 部分中减少生命值的那条指令。否则需要让生命值增加 3，才能抵消原代码减少的 1，最终得到增加 2 的效果。这可能更容易混淆，具体做法仍由你决定。\n"
+"\n"
+"注意 2：\n"
+"在某些游戏中，原始代码可能包含多条指令。有时其他位置的代码会跳入被你改写的跳转指令中间，从而产生未知行为。遇到这种情况，通常应检查附近的跳转并进行修正，或者改用另一个地址注入代码；只要能在注入代码中确定需要修改的地址即可。"
+
+#: unit9.rsloser
+msgctxt "unit9.rsloser"
+msgid "BOO"
+msgstr "_(:з」∠)_"
+
+#: unit9.rsstep8multilevelpointerspw
+#, object-pascal-format
+msgid "Step 8: Multilevel pointers: (PW=%s)"
+msgstr ""
+"------------------------------------------------------------------\n"
+"第 8 关：多级指针（跳关密码=%s）"
+
+#: unit9.rstryagain9
+msgid "Aw, you've almost reached the end. But don't worry, multilevel pointers can be a real pain when dealing with. If you get more experienced someday you can try it again. Are you sure you want to quit?"
+msgstr "噢，你就快结束教程了，但没关系，多级指针真的很难学，等哪天你想起再来吧。确认退出？"
+
+#: unit9.rstutorialstep8
+msgid ""
+"This step will explain how to use multi-level pointers.\n"
+"In step 6 you had a simple level-1 pointer, with the first address found already being the real base address.\n"
+"This step however is a level-4 pointer. It has a pointer to a pointer to a pointer to a pointer to a pointer to the health.\n"
+"\n"
+"You basicly do the same as in step 6. Find out what accesses the value, look at the instruction and what probably is the base pointer value, and what is the offset, and already fill that in or write it down. But in this case the address you'll find will also be a pointer. You just have to find out the pointer to that pointer exactly the same way as you did with the value. Find out what accesses that address you found, look at the assembler instruction, note the probable instruction and offset, and use that.\n"
+"And continue till you can't get any further (usually when the base address is a static address, shown up as green.)\n"
+"\n"
+"Click Change Value to let the tutorial access the health.\n"
+"If you think you've found the pointer path click Change Register. The pointers and value will then change and you'll have 3 seconds to freeze the address to 5000.\n"
+"\n"
+"Extra: This problem can also be solved using an auto assembler script, or using the pointer scanner.\n"
+"Extra2: In some situations it is recommended to change CE's Codefinder settings to Access violations when \n"
+"encountering instructions like mov eax,[eax] since debug registers show it AFTER it was changed, making it hard to find out the value of the pointer.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"Extra3: If you're still reading. You might notice that when looking at the assembler instructions that the pointer is being read and filled out in the same codeblock (same routine, if you know assembler, look up till the start of the routine). This doesn't always happen, but can be really useful in finding a pointer when debugging is troublesome."
+msgstr ""
+"本关将介绍如何使用多级指针。\n"
+"第 6 关使用的是简单的一级指针，第一次找到的地址已经是真正的基址；本关则使用四级指针，需要沿着多层指针关系才能找到生命值。\n"
+"\n"
+"基本操作与第 6 关相同：找出是什么访问了该数值，查看指令，判断可能的基址寄存器和偏移量，并立即填入或记下来。不同的是，这次找到的地址本身仍是一个指针。你需要用查找数值指针时相同的方法，继续查找指向这个指针的指针：找出是什么访问了刚找到的地址，查看汇编指令，记下可能的基址和偏移量，再继续向上查找。\n"
+"重复以上步骤，直到无法再继续。通常最终基址是以绿色显示的静态地址。\n"
+"\n"
+"点击“改变数值”，让教程访问生命值。\n"
+"确认已经找到完整指针路径后，点击“改变指针”。指针和数值都会改变，随后你有 3 秒钟将该地址的数值冻结为 5000。\n"
+"\n"
+"补充：也可以使用自动汇编脚本或指针扫描器解决本关。\n"
+"补充 2：遇到 mov eax,[eax] 之类的指令时，调试寄存器显示的是指令执行后已被修改的值，因此很难确定原来的指针值。在某些情况下，建议把 CE 的“代码查找器”设置改为使用“访问冲突”。\n"
+"\n"
+"补充 3：如果继续观察汇编指令，可能会发现读取指针和填入指针的操作位于同一代码块中（即同一个例程；如果熟悉汇编，可以向上查看到例程开头）。这种情况并非总会出现，但在调试遇到困难时，它对查找指针非常有用。"
+
+#: unit9.rsunrandomizerdetected
+msgid "Unrandomizer detected"
+msgstr "检测到反随机化器"
+
+#: unit9.rsyouvegotsecondslefttochangethevalueto5000
+#, object-pascal-format
+msgid "You've got %s seconds left to change the value to 5000"
+msgstr "你还有 %s 秒可将数值改为 5000"

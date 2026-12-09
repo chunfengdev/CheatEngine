@@ -1,0 +1,13 @@
+- insert:
+    - id: cheatengine-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: cheatengine
+        transport: stdio
+        command: C:\Users\Administrator\AppData\Local\Programs\Python\Python313\python.exe
+        args:
+          - E:\CE77-CN\MCP\MCP_Server\mcp_cheatengine.py
+        cwd: E:\CE77-CN\MCP\MCP_Server
+        env:
+          PYTHONIOENCODING: utf-8
+        failOnStartupError: false

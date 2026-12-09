@@ -1,0 +1,75 @@
+Cheat Engine 7.7 简体中文版（绿色免安装）+ MCP / AI 接入 —— 使用说明
+================================================================================
+
+一、怎么用（一步就够）
+--------------------------------------------------------------------------------
+1. 解压到任意目录（推荐 D:\CheatEngine77-MCP 这类纯英文路径）
+   如果解压到中文目录也没关系：启动 bat 会自动把整包复制到
+   %LOCALAPPDATA%\CheatEngine77-CN 再从那里运行，并在屏幕上告诉你一次。
+   （原因：CE 在非 ASCII 路径下加载不了 autorun 里的 Lua 脚本，
+     也就是 AI 桥接起不来；CE 本体不受影响。）
+2. 双击【启动-CE-中文-含MCP.bat】
+   它按顺序做三件事：
+   - 第一次运行：检查 Python、装 MCP 依赖、把 cheatengine 写进 Claude 配置（约 10 秒）
+   - 之后再运行：跳过上面这些（靠同目录的 _mcp_setup_done 标记），直接起 CE
+   - 最后启动 cheatengine-x86_64.exe（中文界面），CE 自己会开出管道
+     \\.\pipe\CE_MCP_Bridge_v99
+   不想用 AI 的话，直接双击 cheatengine-x86_64.exe 也一样能玩。
+
+二、AI 接管（Claude / Cursor / 任何 MCP 客户端）
+--------------------------------------------------------------------------------
+本包内置 175 个 MCP 工具（进程枚举、附加、读写内存、扫描、指针链、断点、
+反汇编、注入……），走 CE 的命名管道，不需要游戏有插件。
+
+前提：Python 3.9+（https://www.python.org/downloads/windows/ ，勾选
+      "Add python.exe to PATH"）。没装 Python 也能正常用 CE，只是没有 AI。
+
+步骤：
+1. 双击【启动-CE-中文-含MCP.bat】（首次会自动初始化）
+2. 完全退出 Claude Desktop（托盘右键退出），再启动
+3. 在 Claude 里说：用 cheatengine 列出当前进程 / 附加到 xxx.exe / 搜 4 字节 100
+
+想手动重跑初始化：双击【一键安装MCP.bat】（它会重装依赖 + 重写配置）。
+
+其它客户端抄这段：
+{
+  "mcpServers": {
+    "cheatengine": {
+      "command": "python",
+      "args": ["<解压目录>\\MCP\\MCP_Server\\mcp_cheatengine.py"],
+      "cwd": "<解压目录>\\MCP\\MCP_Server",
+      "env": {"PYTHONIOENCODING": "utf-8"}
+    }
+  }
+}
+
+排错：
+- "找不到管道"：CE 没开。开 CE 后重试；关 CE = 工具全部失效，重开即可。
+- "ModuleNotFoundError: mcp.server.fastmcp"：装成了 mcp 2.x，
+  执行 python -m pip install "mcp<2" pywin32 回落。
+- 初始化失败但 CE 正常启动：说明只是 AI 部分没装好，删掉 _mcp_setup_done
+  再双击启动 bat 重试即可。
+- 换 Python 解释器：删 _mcp_setup_done，让 bat 重跑。
+
+三、必须知道的 4 点
+--------------------------------------------------------------------------------
+1. 一次只开一个 CE。开两个会抢同一管道，十几秒后一起退出（像闪退）。
+2. 杀软可能报毒：CE 是内存修改工具，误报常见，不是病毒。主程序带官方签名
+   （属性 → 数字签名 → CN=Cheat Engine EZ），可自己核验。
+3. 有反作弊的游戏（BattlEye / EAC / Vanguard / ACE）别挂，会掉线甚至蓝屏。
+4. 中英文切换：编辑 → 设置 → 常规 → 语言；或双击【启动-英文-诊断.bat】。
+
+四、目录说明
+--------------------------------------------------------------------------------
+启动-CE-中文-含MCP.bat   主入口：AI 初始化 + 启动 CE
+一键安装MCP.bat          手动重跑 MCP 初始化
+启动-英文-诊断.bat       英文界面启动（排查汉化相关问题用）
+setup_mcp.py             初始化脚本本体（装依赖 + 写 Claude 配置）
+cheatengine-x86_64.exe   64 位主程序（中文界面）
+cheatengine-i386.exe     32 位主程序（改老游戏用）
+languages\zh_CN\         简体中文语言包
+autorun\                 CE 内置 Lua 脚本；zz_mcp_bridge.lua 是 MCP 便携加载器
+MCP\MCP_Server\          MCP 服务端（mcp_cheatengine.py = 175 个工具）
+MCP\README.md            桥接项目原始说明
+Tutorial-x86_64.exe      官方教程程序（新手先过一遍，十分钟学会扫描/指针/注入）
+win64\ clibs64\          64 位依赖库，别删

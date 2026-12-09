@@ -1,0 +1,11 @@
+{
+  "name": "@local/cheatengine-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSH bundle: expose the Cheat Engine MCP bridge (175 tools) to this harness",
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}
