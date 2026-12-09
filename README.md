@@ -9,6 +9,12 @@
 
 ---
 
+## 直接下载
+
+不想 clone 的，下载仓库根目录的 **[`CheatEngine-7.7-CHS-MCP.zip`](CheatEngine-7.7-CHS-MCP.zip)**（38.9 MB，381 个文件，解压即用）。解压后目录名不要带中文。
+
+---
+
 ## 快速开始
 
 ```
